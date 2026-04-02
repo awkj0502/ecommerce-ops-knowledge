@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: #1a202c;
+  background: #f7fafc; /* gray-50 */
+}
+
+body input,
+body textarea {
+  color: inherit;
+}
+
+a {
+  color: #3182ce;
+}
+
+a:hover {
+  border-bottom: 1px solid;
+}
+
+p {
+  margin: 8px 0;
+}
+
+code {
+  color: #d69e2e;
+}
+
+li {
+  padding: 4px;
+}
